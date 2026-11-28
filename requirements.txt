@@ -8,4 +8,5 @@ razdel==0.5.0
 scikit-learn==1.9.1
 scipy==1.18.1
 seaborn==0.13.2
+tokenizers==0.23.3
 torch==2.14.1
